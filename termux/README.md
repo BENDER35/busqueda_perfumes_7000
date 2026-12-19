@@ -1,3 +1,5 @@
-# Termux — busqueda perfumes 7000
-
-Lanzador Termux/Linux: `bash termux/busqueda-perfumes-7000.sh --install|--list|--run 1`. Detecta programas Python/Shell/Java del repo (ver PLATAFORMAS.md).
+# Versión Termux de busqueda_perfumes_7000
+```bash
+chmod +x busqueda_perfumes_7000.sh
+./termux/busqueda_perfumes_7000.sh.sh <comando> [args...]
+```
